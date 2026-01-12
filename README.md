@@ -15,7 +15,9 @@ It features a **graphical interface** that visualizes **tokens, grammar producti
 - Arithmetic expressions with correct **operator precedence**  
 - `let` bindings and `print` statements  
 - Interactive **Swing-based GUI**  
-- Supports **comments** and multiline statements  
+- Supports **comments** and multiline statements
+  <img width="1624" height="680" alt="image" src="https://github.com/user-attachments/assets/c01d5ade-874e-4425-b57c-c43227ab949f" />
+<img width="1616" height="846" alt="image" src="https://github.com/user-attachments/assets/1eb67d93-34ea-4aea-b046-13aa0cf998a8" />
 
 ---
 
@@ -44,7 +46,5 @@ Factor  ::= NUM
          | ID
          | "(" Expr ")"
 
-<img width="1629" height="661" alt="image" src="https://github.com/user-attachments/assets/245453f6-4a8d-4dbd-b4b4-a5c328c1a0f6" />
-<img width="1622" height="864" alt="image" src="https://github.com/user-attachments/assets/de916df5-9bef-4209-8686-7363727f0552" />
-<img width="1615" height="752" alt="image" src="https://github.com/user-attachments/assets/b660a391-930a-4429-9ce4-4eee62b889db" />
-<img width="1620" height="772" alt="image" src="https://github.com/user-attachments/assets/ff3ff10f-8efa-4a1c-b51c-b6c0edebe0b3" />
+
+
