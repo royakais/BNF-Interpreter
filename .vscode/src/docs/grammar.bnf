@@ -1,0 +1,17 @@
+Stmt    ::= "let" ID "=" Expr
+         | "print" Expr
+         | Expr
+
+Expr    ::= Term Expr'
+Expr'   ::= "+" Term Expr'
+         | "-" Term Expr'
+         | ε
+
+Term    ::= Factor Term'
+Term'   ::= "*" Factor Term'
+         | "/" Factor Term'
+         | ε
+
+Factor  ::= NUM
+         | ID
+         | "(" Expr ")"
